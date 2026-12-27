@@ -1,0 +1,43 @@
+body {
+  margin: 0;
+  padding: 0;
+}
+
+.load_screen {
+  display: grid;
+  grid-template-rows: 100px 250px auto;
+  row-gap: 10px;
+  place-items: center;
+  height: 100vh;
+  width: 100vw;
+  background-image: url('load.jpg');
+  background-size: cover;
+  background-position: center;
+  overflow: hidden;
+}
+
+.heading {
+  color: #09ffde;
+  font-size: 50px;
+  font-family: Arial, sans-serif;
+}
+
+.icon {
+  width: 150px;
+  height: 150px;
+  padding: 10px;
+  background-color: white;
+  border-radius: 95%;
+}
+
+.btn {
+  width: 150px;
+  height: 40px;
+  padding: 10px;
+  font-size: 20px;
+  background-color: #09ffde;
+  border: 0px solid black;
+  border-radius: 20px; 
+  font-family: Arial, sans-serif;
+  font-weight: bold;
+}

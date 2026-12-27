@@ -1,0 +1,5 @@
+{
+  "watch": ["main.js", "preload.js", "index.html", "src/"],
+  "ext": "js,json,html,css",
+  "ignore": ["node_modules/", "dist/"]
+}
