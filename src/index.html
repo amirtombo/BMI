@@ -3,16 +3,39 @@
   <head>
     <meta charset="UTF-8" />
     <title>BMI</title>
-    <link rel="stylesheet" href="index.css" style="display: block;"/>
+    <link rel="stylesheet" href="index.css"/>
   </head>
   <body>
-    <div class="load_screen">
-      <h1 class="heading"><center>MY BMI</center></h1>
-      <img class="icon" src="body-building.png" alt="Y"/>
-      <button class="btn">Start</button>
+    <div class="load_screen" style="display: block;">
+      <div style="display: flex; justify-content: center; align-items: center; padding: 20px;"><h1 class="heading"><center>MY BMI</center></h1></div>
+      <div style="display: flex; justify-content: center; align-items: center; padding: 20px;"><img class="icon" src="body-building.png" alt="Y"/></div>
+      <div style="display: flex; justify-content: center; align-items: center; padding: 20px;"><button class="btn">check</button></div>
     </div>
     <div class="home" style="display: none;">
-      <h1>Hello from page 2</h1>
+      <h1 class="head"><center>BMI</center></h1>
+      <div class="bmi-cont1">
+        <div class="bmi-info">
+          <div style="display: flex; justify-content: center; align-items: center; background-color: rgb(44, 46, 46); border-radius: 20px;"><h1 style="color: rgb(255, 255, 255); font-family: Arial, sans-serif; "><center>My Info</center></h1></div>
+          <div style="display: flex; justify-content: center; align-items: center;"><label style="color: white; font-family: Arial, sans-serif; font-size:large;">Weight (kg)</label></div>
+          <div style="display: flex; justify-content: center; align-items: center;"><input type="number" class="weight" placeholder="Enter your weight in kg" style="border-radius: 10px; border: none; padding: 5px; color: greenyellow; background-color: rgb(44, 41, 41)"/></div>
+          <div style="display: flex; justify-content: center; align-items: center;"><label style="color: white; font-family: Arial, sans-serif; font-size:large;">Height (m)</label></div>
+          <div style="display: flex; justify-content: center; align-items: center;"><input type="number" class="height" placeholder="Enter your height in cm" style="border-radius: 10px; border: none; padding: 5px; color: greenyellow; background-color: rgb(44, 41, 41)"/></div>
+        </div>
+        <div class="bmi-class">
+          <div class="bmi-display">
+            <h2 style="font-size: 100px; font-family: Verdana, Geneva, Tahoma, sans-serif; color: rgb(252, 253, 250);" class="bmi"><center>0</center></h2>
+          </div>
+          <div class="bmi-status">
+            <h2 style="font: larger; color: rgb(255, 255, 255); font-family:Verdana, Geneva, Tahoma, sans-serif;" class="bmi_class"><center>None</center></h2>
+          </div>
+        </div>
+      </div>
+      <div class="bmi-cont2">
+        <div style="display: flex; justify-content: center; align-items: center;"><button id="calc"><img style="width: 20px; height: 20px;" src="calculator.png" alt="Calculate" />Calculate</button></div>
+        <div style="display: flex; justify-content: center; align-items: center;"><button id="reset"><img style="width: 20px; height: 20px;" src="undo.png" alt="Reset" />Reset</button></div>
+        <div style="display: flex; justify-content: center; align-items: center;"><button id="exit"><img style="width: 20px; height: 20px;" src="logout.png" alt="Exit" />Exit</button></div>
+      </div>
     </div>
+    <script src="calculator.js"></script>
   </body>
 </html>

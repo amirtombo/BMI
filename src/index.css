@@ -5,8 +5,7 @@ body {
 
 .load_screen {
   display: grid;
-  grid-template-rows: 100px 250px auto;
-  row-gap: 10px;
+  grid-template-rows: auto auto auto;
   place-items: center;
   height: 100vh;
   width: 100vw;
@@ -28,6 +27,7 @@ body {
   padding: 10px;
   background-color: white;
   border-radius: 95%;
+  border: none;
 }
 
 .btn {
@@ -40,4 +40,150 @@ body {
   border-radius: 20px; 
   font-family: Arial, sans-serif;
   font-weight: bold;
+}
+
+
+.home {
+  display: grid;
+  grid-template-rows: 50px auto auto;
+  height: 100vh;
+  width: 100vw;
+  background-color: #000000;
+  overflow: hidden;
+}
+
+.head {
+  font-size: 30px;
+  font-family: Arial, sans-serif;
+  padding: 0px;
+  color: white
+}
+
+.bmi-cont1 {
+  display: grid;
+  grid-template-columns: auto auto;
+  column-gap: 10px;
+  place-items: center;
+  background-color: #181a19;
+  padding: 15px;
+}
+
+.bmi-info {
+  display: grid;
+  grid-template-rows: 100px auto auto auto auto;
+  row-gap: 10px;
+  width: 350px;
+  height: 350px;
+  background-color: #151616;
+  padding: 10px;
+}
+
+.weight {
+  width: 200px;
+  padding: 20px;
+  height: 30px;
+}
+
+.height {
+  width: 200px;
+  padding: 20px;
+  height: 30px;
+}
+
+.bmi-cont2 {
+  display: grid;
+  grid-template-columns: auto auto auto;
+  column-gap: 10px;
+  place-items: center;
+  background-color: #333330;
+  padding: 15px;
+  margin-bottom: 0px;
+  height: 55px;
+}
+
+.bmi-class {
+  display: grid;
+  grid-template-rows: 250px 100px;
+  row-gap: 5px;
+  width: 550px;
+  height: 350px;
+  background-color: #1e1f1e;
+  padding: 10px;
+}
+
+.bmi-display {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: hsl(180, 2%, 10%);
+  padding: 10px;
+}
+
+.bmi-status {
+  display: flex;
+  justify-content: center;
+  align-items: center;  
+  background-color: #191a1a;
+  padding: 10px;
+  border-radius: 20px;
+}
+
+#calc {
+  padding: 10px;
+  border-radius: 20px;
+  border: none;
+  width: 200px;
+  height: 40px;
+  background-color: #0ae47e;
+  font-size: large;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  display: grid;
+  grid-template-columns: auto auto;
+}
+
+#calc:active {
+  background-color: white;
+}
+
+#reset {
+  padding: 10px;
+  border-radius: 20px;
+  border: none;
+  width: 200px;
+  height: 40px;
+  background-color: #bce40a;
+  font-size: large;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  display: grid;
+  grid-template-columns: auto auto;
+}
+
+#reset:active {
+  background-color: white;
+}
+
+#exit {
+  padding: 10px;
+  border-radius: 20px;
+  border: none;
+  width: 200px;
+  height: 40px;
+  background-color: #e4190a;
+  font-size: large;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  display: grid;
+  grid-template-columns: auto auto;
+  column-gap: 0px;
+}
+
+#exit:active {
+  background-color: white;
+}
+
+.weight:active {
+  border: 2px solid greenyellow;
+}
+
+.height:active {
+  border: 2px solid greenyellow;
 }
